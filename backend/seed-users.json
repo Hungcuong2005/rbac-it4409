@@ -1,0 +1,22 @@
+[
+  {
+    "email": "cuong.ph235286@sis.hust.edu.vn",
+    "fullName": "Phạm Hùng Cường",
+    "roleCodes": ["super-admin"]
+  },
+  {
+    "email": "trung.pq235445@sis.hust.edu.vn",
+    "fullName": "Phạm Quang Trung",
+    "roleCodes": ["user-manager"]
+  },
+  {
+    "email": "dan.tb235311@sis.hust.edu.vn",
+    "fullName": "Trần Bá Dân",
+    "roleCodes": ["auditor", "role-viewer"]
+  },
+  {
+    "email": "duong.nt234343@sis.hust.edu.vn",
+    "fullName": "Nguyễn Tùng Dương",
+    "roleCodes": ["member"]
+  }
+]

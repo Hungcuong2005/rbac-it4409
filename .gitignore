@@ -1,0 +1,5 @@
+node_modules/
+.env
+.env.*
+!.env.example
+backend/seed-users.local.json

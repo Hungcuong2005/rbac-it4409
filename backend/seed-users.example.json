@@ -1,0 +1,27 @@
+[
+  {
+    "email": "admin.nguyen@example.com",
+    "fullName": "Nguyễn Minh An",
+    "roleCodes": ["super-admin"]
+  },
+  {
+    "email": "manager.tran@example.com",
+    "fullName": "Trần Bảo Linh",
+    "roleCodes": ["user-manager"]
+  },
+  {
+    "email": "auditor.le@example.com",
+    "fullName": "Lê Hoàng Minh",
+    "roleCodes": ["auditor", "role-viewer"]
+  },
+  {
+    "email": "member.nguyen@example.com",
+    "fullName": "Nguyễn Ngọc Mai",
+    "roleCodes": ["member"]
+  },
+  {
+    "email": "member.pham@example.com",
+    "fullName": "Phạm Khánh Duy",
+    "roleCodes": ["member"]
+  }
+]
